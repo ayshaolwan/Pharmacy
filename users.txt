@@ -1,0 +1,8 @@
+
+aysha,ayshaolwan@gmail.com,enter password
+aysha-olwan,olwan@gmail.com,enter password
+demah,dehmahjamal@gmail.com,123456
+jana,jana@gmail.com,123456
+omar,omar@gmail.com,123456
+osama,osama@gmail.com,123456
+dalal,dalal@gmail.com,123456
